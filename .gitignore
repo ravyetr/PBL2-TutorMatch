@@ -5,6 +5,7 @@
 
 # 1. Build Outputs and Directories
 build/
+cmake-build-*/
 bin/
 lib/
 out/
@@ -53,11 +54,7 @@ CMakeLists.txt.user*
 # 5. Flat-File Runtime Database & Sensitive Records (Strictly Excluded)
 /data/*.dat
 /data/*.dat.tmp
-/data/archive/*
-!/data/archive/legacy_bookings/
-!/data/archive/legacy_users/
-/data/archive/legacy_users/*
-!/data/archive/legacy_users/users_legacy_11fields_pre_migration.dat
+/data/archive/
 /data/backup_*/
 /data/staging_*/
 !/data/.gitkeep
@@ -77,8 +74,12 @@ users_test_sandbox.dat
 *.bak
 *.bak_*
 
-# 7. Scratch Directories
+# 7. Internal Documentation, Utility Scripts, Scratch & Secrets
+/docs/
+/scripts/
 /scratch/
+.env
+.env.*
 
 # 8. OS Generated Files
 Thumbs.db

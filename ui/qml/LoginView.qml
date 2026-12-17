@@ -179,7 +179,7 @@ Item {
                             id: usernameField
                             Layout.fillWidth: true
                             height: 38
-                            text: "student_nam"
+                            text: ""
                             color: Theme.textDark
                             placeholderText: "Nhập tên đăng nhập..."
                             background: Rectangle {
@@ -203,7 +203,7 @@ Item {
                             id: passwordField
                             Layout.fillWidth: true
                             height: 38
-                            text: "pass123"
+                            text: ""
                             echoMode: TextInput.Password
                             color: Theme.textDark
                             placeholderText: "Nhập mật khẩu..."
@@ -212,82 +212,6 @@ Item {
                                 radius: 6
                                 border.color: passwordField.activeFocus ? Theme.sidebarBg : Theme.cardBorder
                                 border.width: 1
-                            }
-                        }
-                    }
-
-                    // Quick Preset Chips for Debug
-                    Text {
-                        text: "Đăng nhập nhanh mẫu:"
-                        font.pixelSize: 11
-                        color: Theme.textMuted
-                    }
-                    RowLayout {
-                        spacing: 8
-                        Button {
-                            text: "1. Học viên"
-                            contentItem: Text {
-                                text: parent.text
-                                font.bold: true
-                                font.pixelSize: 11
-                                color: Theme.textDark
-                                horizontalAlignment: Text.AlignHCenter
-                                verticalAlignment: Text.AlignVCenter
-                            }
-                            background: Rectangle {
-                                implicitWidth: 95
-                                implicitHeight: 30
-                                radius: 6
-                                color: parent.hovered ? Theme.bgApp : Theme.accentBlue
-                                border.color: Theme.cardBorder
-                            }
-                            onClicked: {
-                                usernameField.text = "student_nam"
-                                passwordField.text = "pass123"
-                            }
-                        }
-                        Button {
-                            text: "2. Gia sư"
-                            contentItem: Text {
-                                text: parent.text
-                                font.bold: true
-                                font.pixelSize: 11
-                                color: Theme.textDark
-                                horizontalAlignment: Text.AlignHCenter
-                                verticalAlignment: Text.AlignVCenter
-                            }
-                            background: Rectangle {
-                                implicitWidth: 95
-                                implicitHeight: 30
-                                radius: 6
-                                color: parent.hovered ? Theme.bgApp : Theme.accentBlue
-                                border.color: Theme.cardBorder
-                            }
-                            onClicked: {
-                                usernameField.text = "tutor_math"
-                                passwordField.text = "pass123"
-                            }
-                        }
-                        Button {
-                            text: "3. Admin"
-                            contentItem: Text {
-                                text: parent.text
-                                font.bold: true
-                                font.pixelSize: 11
-                                color: Theme.textDark
-                                horizontalAlignment: Text.AlignHCenter
-                                verticalAlignment: Text.AlignVCenter
-                            }
-                            background: Rectangle {
-                                implicitWidth: 95
-                                implicitHeight: 30
-                                radius: 6
-                                color: parent.hovered ? Theme.bgApp : Theme.accentBlue
-                                border.color: Theme.cardBorder
-                            }
-                            onClicked: {
-                                usernameField.text = "admin"
-                                passwordField.text = "admin123"
                             }
                         }
                     }
